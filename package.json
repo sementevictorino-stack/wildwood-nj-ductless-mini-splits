@@ -1,0 +1,10 @@
+{
+  "name": "wildwood-ductless-website",
+  "version": "1.0.0",
+  "description": "Local service website for ductless mini splits and water heater services in Wildwood, NJ.",
+  "scripts": {
+    "start": "npx serve src"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
